@@ -1,17 +1,3 @@
-- repo: homebrew
-  srcname: whisper.cpp
-  visiblename: whisper.cpp
-  version: 1.9.6
-  origversion: null
-  status: newest
-  summary: Port of OpenAI's Whisper model in C/C++
-- repo: homebrew
-  srcname: whisper.cpp
-  visiblename: whisper.cpp
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Port of OpenAI's Whisper model in C/C++
 - repo: alpine_3_24
   subrepo: community
   srcname: whisper.cpp
@@ -207,21 +193,6 @@
     - hugo@whynothugo.nl
   licenses:
     - MIT
-- repo: fedora_41
-  subrepo: release
-  srcname: whisper-cpp
-  binnames:
-    - whisper-cpp
-    - whisper-cpp-devel
-  visiblename: whisper-cpp
-  version: 1.6.2
-  origversion: 1.6.2-2.fc41
-  status: outdated
-  summary: Port of OpenAI's Whisper model in C/C++
-  licenses:
-    - MIT
-  categories:
-    - Unspecified
 - repo: alt_p11
   srcname: whisper.cpp
   binnames:
@@ -426,6 +397,21 @@
     - MIT
   categories:
     - Unspecified
+- repo: fedora_41
+  subrepo: release
+  srcname: whisper-cpp
+  binnames:
+    - whisper-cpp
+    - whisper-cpp-devel
+  visiblename: whisper-cpp
+  version: 1.6.2
+  origversion: 1.6.2-2.fc41
+  status: outdated
+  summary: Port of OpenAI's Whisper model in C/C++
+  licenses:
+    - MIT
+  categories:
+    - Unspecified
 - repo: fedora_42
   subrepo: release
   srcname: whisper-cpp
@@ -560,6 +546,20 @@
   origversion: null
   status: outdated
   summary: OpenAI's Whisper model in C/C++
+- repo: homebrew
+  srcname: whisper.cpp
+  visiblename: whisper.cpp
+  version: 1.9.6
+  origversion: null
+  status: newest
+  summary: Port of OpenAI's Whisper model in C/C++
+- repo: homebrew
+  srcname: whisper.cpp
+  visiblename: whisper.cpp
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Port of OpenAI's Whisper model in C/C++
 - repo: kali_rolling
   subrepo: main
   srcname: whisper.cpp
@@ -684,13 +684,6 @@
   summary: Port of OpenAI's Whisper model in C/C++ (mingw-w64)
   licenses:
     - spdx:MIT
-- repo: vcpkg
-  srcname: whisper-cpp
-  visiblename: whisper-cpp
-  version: 1.8.6
-  origversion: null
-  status: outdated
-  summary: Port of OpenAI's Whisper model in C/C++
 - repo: msys2_ucrt64
   srcname: mingw-w64-whisper.cpp
   binname: mingw-w64-ucrt-x86_64-whisper.cpp
@@ -1027,6 +1020,13 @@
     - pere@debian.org
   categories:
     - universe/misc
+- repo: vcpkg
+  srcname: whisper-cpp
+  visiblename: whisper-cpp
+  version: 1.8.6
+  origversion: null
+  status: outdated
+  summary: Port of OpenAI's Whisper model in C/C++
 - repo: xrepo
   srcname: whisper.cpp
   visiblename: whisper.cpp

@@ -14,15 +14,15 @@ x install whisper.cpp
 
 ## Code insight
 
-Total: **573,094** lines of code across **1008** files in the top 5 languages.
+Total: **607,780** lines of code across **1040** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Cpp | 226,523 | 16,634 | 39,450 | 331 |
-| CHeader | 120,349 | 18,293 | 22,152 | 254 |
-| C | 83,520 | 6,028 | 16,474 | 125 |
-| CppHeader | 34,043 | 5,870 | 6,191 | 88 |
-| Cuda | 26,328 | 1,556 | 4,400 | 210 |
+| Cpp | 234,590 | 16,981 | 40,260 | 339 |
+| CHeader | 129,140 | 18,439 | 23,115 | 270 |
+| C | 97,957 | 5,945 | 17,833 | 130 |
+| CppHeader | 34,430 | 5,881 | 6,222 | 88 |
+| Cuda | 28,367 | 1,704 | 4,669 | 213 |
 
 ## OpenSSF Scorecard
 
@@ -42,41 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.9.6` (2026-11-23)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-08
 
 ## Popularity
 
-- **Stars**: 55,972 · **Forks**: 6,412 · **Open issues**: 2,021 · **Contributors**: 1,224
+- **Stars**: 56,012 · **Forks**: 6,420 · **Open issues**: 2,025 · **Contributors**: 1,245
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 1134 · **Open PRs**: 192 · **Closed issues**: 1833 · **Open issues**: 188 · **Commits**: 6092
+- **Releases**: 47 · **Merged PRs**: 1136 · **Open PRs**: 190 · **Closed issues**: 1835 · **Open issues**: 190 · **Commits**: 6211
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-07 | 2 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-08 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-08 | 7 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-10 | 13 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-12 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2024-12-17 | 25 | 0 | 0 | 0 | 0 | 0 |
-
-## Distribution status
-
-Reported by **81** distros on [repology.org](https://repology.org/project/whisper.cpp). **22** are ✅ on the latest upstream release, **49** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `1.9.6` | ✅ latest |
-| Debian 14 | `1.9.6` | ✅ latest |
-| Ubuntu 26.04 LTS | `1.8.3` | ⚠️ outdated |
-| Arch | `1.9.5` | ⚠️ outdated |
-| Homebrew | `1.9.6` | ✅ latest |
-| Fedora rawhide | `1.9.3` | ⚠️ outdated |
-| Nix unstable | `1.9.5` | ⚠️ outdated |
-| Alpine edge | `1.9.6` | ✅ latest |
+| 30d | 2026-11-08 | 2 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-09 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-09 | 7 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-11 | 13 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-13 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2024-12-18 | 25 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -87,4 +72,4 @@ Install metadata for whisper.cpp lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261207.yml` · 2026-12-07T09:21:59Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T12:39:31Z._

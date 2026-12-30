@@ -26,13 +26,13 @@ x install whisper.cpp
 
 ## OpenSSF Scorecard 评分
 
-总评分: **4.2 / 10**
+总评分: **4.3 / 10**
 
 评分最低的几项:
 
-- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## 源代码
 
@@ -46,22 +46,22 @@ x install whisper.cpp
 
 ## 流行度
 
-- **Star**: 56,556 · **Fork**: 6,481 · **开放 issue**: 2,041 · **贡献者**: 1,244
+- **Star**: 56,583 · **Fork**: 6,482 · **开放 issue**: 2,041 · **贡献者**: 1,244
 
 ## 累计统计
 
-- **发布数**: 47 · **已合并 PR**: 1138 · **开放 PR**: 204 · **已关闭 issue**: 1838 · **开放 issue**: 203 · **提交数**: 6213
+- **发布数**: 47 · **已合并 PR**: 1138 · **开放 PR**: 206 · **已关闭 issue**: 1838 · **开放 issue**: 203 · **提交数**: 6213
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## 改进这些数据
 
@@ -72,4 +72,4 @@ whisper.cpp 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/insta
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261229.yml` · 2026-12-29T08:12:42Z._
+_数据快照: `data/card/261230.yml` · 2026-12-30T07:40:55Z._

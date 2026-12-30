@@ -26,13 +26,13 @@ Total: **607,798** lines of code across **1040** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **4.2 / 10**
+Overall score: **4.3 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (0/10) — Found 2/30 approved changesets -- score normalized to 0
-- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
+- **Code-Review** (1/10) — Found 3/30 approved changesets -- score normalized to 1
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Token-Permissions** (0/10) — detected GitHub workflow tokens with excessive permissions
 
 ## Source
 
@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 56,556 · **Forks**: 6,481 · **Open issues**: 2,041 · **Contributors**: 1,244
+- **Stars**: 56,583 · **Forks**: 6,482 · **Open issues**: 2,041 · **Contributors**: 1,244
 
 ## Totals (cumulative)
 
-- **Releases**: 47 · **Merged PRs**: 1138 · **Open PRs**: 204 · **Closed issues**: 1838 · **Open issues**: 203 · **Commits**: 6213
+- **Releases**: 47 · **Merged PRs**: 1138 · **Open PRs**: 206 · **Closed issues**: 1838 · **Open issues**: 203 · **Commits**: 6213
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-30 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-30 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-02 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-03 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-08 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-31 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-03 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-04 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-09 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for whisper.cpp lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T08:12:41Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T07:40:54Z._

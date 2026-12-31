@@ -46,7 +46,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 56,583 · **Forks**: 6,482 · **Open issues**: 2,041 · **Contributors**: 1,244
+- **Stars**: 56,614 · **Forks**: 6,481 · **Open issues**: 2,041 · **Contributors**: 1,244
 
 ## Totals (cumulative)
 
@@ -56,12 +56,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-31 | 2 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-10-01 | 4 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-07-03 | 10 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2026-01-04 | 17 | 0 | 0 | 0 | 0 | 0 |
-| last720d | 2025-01-09 | 23 | 0 | 0 | 0 | 0 | 0 |
+| 30d | 2026-12-01 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-11-01 | 2 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-10-02 | 4 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-07-04 | 10 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2026-01-05 | 17 | 0 | 0 | 0 | 0 | 0 |
+| last720d | 2025-01-10 | 23 | 0 | 0 | 0 | 0 | 0 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for whisper.cpp lives in the [x-cmd/install](https://github.com
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T07:40:54Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T07:33:56Z._

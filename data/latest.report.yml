@@ -7,7 +7,7 @@ about:
   latestVersion: "v1.9.6"
   latestRelease: "v1.9.6"
   latestPrerelease: "b5907"
-  collectedAt: 2027-01-01T08:02:22Z
+  collectedAt: 2027-01-02T07:23:21Z
 timeline:
   created: 2022-09-25
   lastCommit: 2026-12-11
@@ -15,9 +15,9 @@ timeline:
   lastRelease: 2026-11-23
   lastPrerelease: 2026-11-20
 popularity:
-  star: 56642
-  watcher: 424
-  fork: 6486
+  star: 56677
+  watcher: 426
+  fork: 6493
   release: 47
   contributor: 1244
   pullRequest: 1628
@@ -48,7 +48,7 @@ language:
 totalBytes: 29299637
 recent:
   last30d:
-    since: 2026-12-02
+    since: 2026-12-03
     release: 0
     mergedPR: 0
     openPR: 0
@@ -56,7 +56,7 @@ recent:
     openIssue: 0
     commit: 0
   last60d:
-    since: 2026-11-02
+    since: 2026-11-03
     release: 2
     mergedPR: 0
     openPR: 0
@@ -64,7 +64,7 @@ recent:
     openIssue: 0
     commit: 0
   last90d:
-    since: 2026-10-03
+    since: 2026-10-04
     release: 4
     mergedPR: 0
     openPR: 0
@@ -72,7 +72,7 @@ recent:
     openIssue: 0
     commit: 0
   last180d:
-    since: 2026-07-05
+    since: 2026-07-06
     release: 10
     mergedPR: 0
     openPR: 0
@@ -80,7 +80,7 @@ recent:
     openIssue: 0
     commit: 0
   last360d:
-    since: 2026-01-06
+    since: 2026-01-07
     release: 17
     mergedPR: 0
     openPR: 0
@@ -88,7 +88,7 @@ recent:
     openIssue: 0
     commit: 0
   last720d:
-    since: 2025-01-11
+    since: 2025-01-12
     release: 23
     mergedPR: 0
     openPR: 0
@@ -104,7 +104,7 @@ total:
   commit: 6213
 ---
 path: /home/runner/.x-repo/github.com/ggerganov/whisper.cpp
-collectedAt: 2027-01-01T08:02:59Z
+collectedAt: 2027-01-02T07:23:33Z
 loc:
   Cpp:
     code: 234608
